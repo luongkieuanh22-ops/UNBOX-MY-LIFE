@@ -1,1 +1,169 @@
 
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UNBOX MY LIFE</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f5efe5;
+      color: #382c25;
+      font-family: Arial, sans-serif;
+      line-height: 1.8;
+    }
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #d8c8b5;
+      letter-spacing: 2px;
+    }
+    header strong { font-size: 18px; }
+    header span { font-size: 12px; }
+    .hero {
+      padding: 90px 8% 85px;
+      text-align: center;
+      background: #e8d8c4;
+    }
+    .label {
+      display: inline-block;
+      padding: 4px 15px;
+      border: 1px solid #a64e39;
+      color: #a64e39;
+      font-size: 12px;
+      letter-spacing: 3px;
+    }
+    h1 {
+      font-size: clamp(42px, 8vw, 88px);
+      line-height: 1.15;
+      margin: 25px 0 12px;
+      letter-spacing: -3px;
+    }
+    .subtitle { font-size: 21px; }
+    .hero p { max-width: 600px; margin: 22px auto; }
+    .stamp {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 7px 16px;
+      border: 2px solid #a64e39;
+      color: #a64e39;
+      transform: rotate(-4deg);
+      font-weight: bold;
+    }
+    main { max-width: 1000px; margin: auto; padding: 35px 24px 80px; }
+    .intro {
+      text-align: center;
+      padding: 45px 0;
+      border-bottom: 1px dashed #bca993;
+    }
+    .eyebrow { color: #a64e39; letter-spacing: 3px; font-size: 12px; }
+    h2 { font-size: 30px; margin: 8px 0 16px; }
+    .intro p { max-width: 680px; margin: auto; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 35px;
+    }
+    .card {
+      background: #fffaf2;
+      border: 1px solid #ddcbb6;
+      padding: 28px;
+      min-height: 205px;
+    }
+    .number { color: #a64e39; font-size: 13px; letter-spacing: 2px; }
+    .card h3 { font-size: 21px; margin: 8px 0; }
+    .object {
+      margin-top: 35px;
+      padding: 30px;
+      background: #d9c1a5;
+      text-align: center;
+    }
+    .object strong { color: #8c392b; }
+    footer {
+      padding: 28px 15px;
+      text-align: center;
+      background: #382c25;
+      color: #f5efe5;
+      font-size: 13px;
+    }
+    @media (max-width: 600px) {
+      header { padding: 18px 5%; }
+      .hero { padding: 65px 6%; }
+      .cards { grid-template-columns: 1fr; }
+      main { padding: 20px 18px 55px; }
+      h1 { letter-spacing: -1px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>UNBOX MY LIFE</strong>
+    <span>OBJECT × MEMORY × STORY</span>
+  </header>
+
+  <section class="hero">
+    <span class="label">A PERSONAL ARCHIVE</span>
+    <h1>UNBOX<br>MY LIFE</h1>
+    <div class="subtitle">하나의 물건, 하나의 이야기</div>
+    <p>물건을 열면, 한 사람의 이야기가 열린다.</p>
+    <div class="stamp">MEMORY INSIDE</div>
+  </section>
+
+  <main>
+    <section class="intro">
+      <div class="eyebrow">ABOUT THE PROGRAM</div>
+      <h2>일상의 물건 속에 담긴 이야기</h2>
+      <p>
+        UNBOX MY LIFE는 한 사람에게 특별한 의미가 있는 물건을 통해
+        그 사람의 일상과 추억, 그리고 삶의 이야기를 소개하는 프로그램이다.
+        물건에 담긴 기억과 감정을 함께 나눈다.
+      </p>
+    </section>
+
+    <section class="cards">
+      <article class="card">
+        <div class="number">01 / INTRODUCTION</div>
+        <h3>프로그램 소개</h3>
+        <p>나에게 특별한 물건 하나를 공개하고, 그 물건에 얽힌 경험과 이야기를 나눈다.</p>
+      </article>
+
+      <article class="card">
+        <div class="number">02 / INTENTION</div>
+        <h3>기획 의도</h3>
+        <p>평범한 물건에 숨겨진 기억과 감정을 발견하고, 서로를 더 깊이 이해한다.</p>
+      </article>
+
+      <article class="card">
+        <div class="number">03 / GENRE & FORMAT</div>
+        <h3>장르와 포맷</h3>
+        <p>라이프스타일 · 인터뷰 · 휴먼 스토리. 출연자가 소장품을 공개하며 이야기를 나누는 토크형 콘텐츠.</p>
+      </article>
+
+      <article class="card">
+        <div class="number">04 / KEY POINTS</div>
+        <h3>관점 포인트</h3>
+        <p><strong>OBJECT</strong> 물건의 의미<br>
+        <strong>MEMORY</strong> 연결된 추억과 감정<br>
+        <strong>STORY</strong> 한 사람의 개성과 삶</p>
+      </article>
+    </section>
+
+    <section class="object">
+      <div class="eyebrow">OBJECT × MEMORY × STORY</div>
+      <h2>모든 물건에는 이야기가 있다.</h2>
+      <p>당신에게 가장 특별한 물건은 무엇인가요?</p>
+      <strong>OPEN YOUR STORY.</strong>
+    </section>
+  </main>
+
+  <footer>
+    UNBOX MY LIFE · 하나의 물건, 하나의 이야기
+  </footer>
+</body>
+</html>
+
