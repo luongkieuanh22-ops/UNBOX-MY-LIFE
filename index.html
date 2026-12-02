@@ -2,168 +2,317 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>UNBOX MY LIFE</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: #f5efe5;
-      color: #382c25;
-      font-family: Arial, sans-serif;
-      line-height: 1.8;
-    }
-    header {
-      padding: 22px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #d8c8b5;
-      letter-spacing: 2px;
-    }
-    header strong { font-size: 18px; }
-    header span { font-size: 12px; }
-    .hero {
-      padding: 90px 8% 85px;
-      text-align: center;
-      background: #e8d8c4;
-    }
-    .label {
-      display: inline-block;
-      padding: 4px 15px;
-      border: 1px solid #a64e39;
-      color: #a64e39;
-      font-size: 12px;
-      letter-spacing: 3px;
-    }
-    h1 {
-      font-size: clamp(42px, 8vw, 88px);
-      line-height: 1.15;
-      margin: 25px 0 12px;
-      letter-spacing: -3px;
-    }
-    .subtitle { font-size: 21px; }
-    .hero p { max-width: 600px; margin: 22px auto; }
-    .stamp {
-      display: inline-block;
-      margin-top: 18px;
-      padding: 7px 16px;
-      border: 2px solid #a64e39;
-      color: #a64e39;
-      transform: rotate(-4deg);
-      font-weight: bold;
-    }
-    main { max-width: 1000px; margin: auto; padding: 35px 24px 80px; }
-    .intro {
-      text-align: center;
-      padding: 45px 0;
-      border-bottom: 1px dashed #bca993;
-    }
-    .eyebrow { color: #a64e39; letter-spacing: 3px; font-size: 12px; }
-    h2 { font-size: 30px; margin: 8px 0 16px; }
-    .intro p { max-width: 680px; margin: auto; }
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
-      margin-top: 35px;
-    }
-    .card {
-      background: #fffaf2;
-      border: 1px solid #ddcbb6;
-      padding: 28px;
-      min-height: 205px;
-    }
-    .number { color: #a64e39; font-size: 13px; letter-spacing: 2px; }
-    .card h3 { font-size: 21px; margin: 8px 0; }
-    .object {
-      margin-top: 35px;
-      padding: 30px;
-      background: #d9c1a5;
-      text-align: center;
-    }
-    .object strong { color: #8c392b; }
-    footer {
-      padding: 28px 15px;
-      text-align: center;
-      background: #382c25;
-      color: #f5efe5;
-      font-size: 13px;
-    }
-    @media (max-width: 600px) {
-      header { padding: 18px 5%; }
-      .hero { padding: 65px 6%; }
-      .cards { grid-template-columns: 1fr; }
-      main { padding: 20px 18px 55px; }
-      h1 { letter-spacing: -1px; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UNBOX MY LIFE | Visual Identity</title>
+<style>
+:root {
+  --cream: #f7efe5;
+  --beige: #e6d7c5;
+  --brown: #3b2b23;
+  --rust: #a84630;
+  --tan: #c9b49a;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--brown);
+  font-family: Arial, "Apple SD Gothic Neo", sans-serif;
+  line-height: 1.7;
+}
+a { color: inherit; text-decoration: none; }
+header {
+  padding: 20px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid var(--tan);
+}
+.logo { font-size: 22px; font-weight: 900; letter-spacing: 3px; }
+nav { display: flex; gap: 22px; flex-wrap: wrap; font-size: 13px; }
+nav a:hover { color: var(--rust); }
+.hero {
+  min-height: 540px;
+  padding: 90px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: var(--beige);
+}
+.eyebrow {
+  color: var(--rust);
+  border: 1px solid var(--rust);
+  padding: 5px 15px;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+h1 { font-size: clamp(48px, 9vw, 100px); line-height: 1.02; margin: 28px 0; letter-spacing: -3px; }
+.hero p { font-size: 18px; }
+.stamp {
+  display: inline-block;
+  border: 2px solid var(--rust);
+  color: var(--rust);
+  padding: 7px 15px;
+  transform: rotate(-4deg);
+  font-weight: bold;
+  margin-top: 22px;
+}
+section { padding: 76px 7%; }
+.section-label { color: var(--rust); font-size: 12px; letter-spacing: 3px; }
+h2 { font-size: clamp(28px, 4vw, 42px); margin: 5px 0 25px; line-height: 1.25; }
+h3 { margin-top: 0; }
+.intro-grid, .identity-grid, .motif-grid, .banner-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+.panel {
+  border: 1px solid var(--tan);
+  padding: 25px;
+  background: rgba(255,255,255,.25);
+}
+.muted { color: #78665a; font-size: 14px; }
+#motif { background: #eee2d2; }
+.motif-card {
+  min-height: 190px;
+  padding: 24px;
+  border: 1px solid var(--tan);
+  background: var(--cream);
+}
+.box-motif {
+  width: 90px; height: 65px;
+  margin: 8px 0 20px;
+  background: var(--beige);
+  border: 2px solid var(--brown);
+  position: relative;
+}
+.box-motif:before {
+  content: "";
+  position: absolute;
+  top: -12px; left: 8px;
+  width: 70px; height: 12px;
+  background: var(--rust);
+  transform: skew(-35deg);
+}
+.barcode {
+  width: 100px; height: 55px;
+  background: repeating-linear-gradient(90deg,
+    var(--brown) 0 2px, transparent 2px 5px,
+    var(--brown) 5px 9px, transparent 9px 12px);
+}
+.tape {
+  display: inline-block;
+  background: #d9c3a6;
+  padding: 9px 20px;
+  transform: rotate(-5deg);
+  margin: 12px 0 24px;
+}
+.photo-motif {
+  width: 100px; height: 70px;
+  background: var(--beige);
+  border: 7px solid white;
+  box-shadow: 0 2px 7px #b5a18a;
+  transform: rotate(4deg);
+}
+.swatches { display: flex; gap: 12px; flex-wrap: wrap; }
+.swatch { width: 88px; font-size: 11px; }
+.swatch-color { height: 58px; border: 1px solid #c7b8a5; margin-bottom: 7px; }
+.type-sample { padding: 15px 0; border-bottom: 1px solid var(--tan); }
+.type-sample strong { display: block; font-size: 27px; }
+.banner-grid { grid-template-columns: 1fr; }
+.banner {
+  padding: 26px;
+  background: var(--beige);
+  border: 1px solid var(--tan);
+  overflow: hidden;
+  position: relative;
+}
+.banner small { color: var(--rust); letter-spacing: 2px; }
+.banner h3 { font-size: clamp(22px, 4vw, 42px); margin: 10px 0; }
+.banner p { margin-bottom: 0; }
+.banner-main { aspect-ratio: 1920 / 600; display:flex; flex-direction:column; justify-content:center; }
+.banner-wide { aspect-ratio: 970 / 250; display:flex; justify-content:space-between; align-items:center; gap:15px; }
+.banner-web { aspect-ratio: 1200 / 628; }
+.banner-square { aspect-ratio: 1; display:flex; flex-direction:column; justify-content:center; text-align:center; align-items:center; }
+.banner-square h3 { font-size: clamp(28px, 5vw, 55px); }
+.banner .stamp { margin-top: 12px; }
+footer {
+  padding: 35px 7%;
+  background: var(--brown);
+  color: var(--cream);
+  display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap;
+}
+@media (max-width: 650px) {
+  header { align-items:flex-start; flex-direction:column; }
+  nav { gap:12px; }
+  section { padding: 52px 6%; }
+  .intro-grid, .identity-grid, .motif-grid { grid-template-columns:1fr; }
+  .hero { min-height: 460px; padding: 65px 20px; }
+  .banner { padding: 16px; }
+  .banner h3 { font-size: 20px; }
+  .banner p { font-size: 12px; }
+}
+</style>
 </head>
 <body>
-  <header>
-    <strong>UNBOX MY LIFE</strong>
-    <span>OBJECT × MEMORY × STORY</span>
-  </header>
 
-  <section class="hero">
-    <span class="label">A PERSONAL ARCHIVE</span>
-    <h1>UNBOX<br>MY LIFE</h1>
-    <div class="subtitle">하나의 물건, 하나의 이야기</div>
-    <p>물건을 열면, 한 사람의 이야기가 열린다.</p>
-    <div class="stamp">MEMORY INSIDE</div>
-  </section>
+<header>
+  <a class="logo" href="#home">UNBOX MY LIFE</a>
+  <nav>
+    <a href="#about">프로그램 소개</a>
+    <a href="#motif">GRAPHIC MOTIF</a>
+    <a href="#identity">VISUAL IDENTITY</a>
+    <a href="#banners">BANNERS</a>
+  </nav>
+</header>
 
-  <main>
-    <section class="intro">
-      <div class="eyebrow">ABOUT THE PROGRAM</div>
-      <h2>일상의 물건 속에 담긴 이야기</h2>
-      <p>
-        UNBOX MY LIFE는 한 사람에게 특별한 의미가 있는 물건을 통해
-        그 사람의 일상과 추억, 그리고 삶의 이야기를 소개하는 프로그램이다.
-        물건에 담긴 기억과 감정을 함께 나눈다.
-      </p>
-    </section>
+<main>
+<section class="hero" id="home">
+  <span class="eyebrow">A PERSONAL ARCHIVE</span>
+  <h1>UNBOX<br>MY LIFE</h1>
+  <p><strong>하나의 물건, 하나의 이야기</strong></p>
+  <p>물건을 열면, 한 사람의 이야기가 열린다.</p>
+  <span class="stamp">MEMORY INSIDE</span>
+</section>
 
-    <section class="cards">
-      <article class="card">
-        <div class="number">01 / INTRODUCTION</div>
-        <h3>프로그램 소개</h3>
-        <p>나에게 특별한 물건 하나를 공개하고, 그 물건에 얽힌 경험과 이야기를 나눈다.</p>
-      </article>
+<section id="about">
+  <span class="section-label">01 / ABOUT THE PROGRAM</span>
+  <h2>프로그램 소개</h2>
+  <div class="intro-grid">
+    <article class="panel">
+      <h3>프로그램 소개</h3>
+      <p>UNBOX MY LIFE는 한 사람에게 특별한 의미가 있는 물건을 통해 그 사람의 일상과 추억, 그리고 삶의 이야기를 소개하는 프로그램이다.</p>
+    </article>
+    <article class="panel">
+      <h3>기획 의도</h3>
+      <p>평범한 물건 속에 담긴 개인의 기억과 감정을 발견하고, 물건을 통해 서로를 더 깊이 이해할 수 있도록 한다.</p>
+    </article>
+    <article class="panel">
+      <h3>장르와 포맷</h3>
+      <p>라이프스타일 · 인터뷰 · 휴먼 스토리</p>
+      <p class="muted">개인의 물건을 소개하고 그 물건과 연결된 경험을 나누는 스토리형 콘텐츠</p>
+    </article>
+    <article class="panel">
+      <h3>핵심 키워드</h3>
+      <p>OBJECT × MEMORY × STORY</p>
+      <p class="muted">Object / Archive / Emotion / Discovery</p>
+    </article>
+  </div>
+</section>
 
-      <article class="card">
-        <div class="number">02 / INTENTION</div>
-        <h3>기획 의도</h3>
-        <p>평범한 물건에 숨겨진 기억과 감정을 발견하고, 서로를 더 깊이 이해한다.</p>
-      </article>
+<section id="motif">
+  <span class="section-label">02 / GRAPHIC MOTIF</span>
+  <h2>Graphic Motif System</h2>
+  <p>일상적인 물건과 기록의 요소를 활용하여 프로그램의 시각적 언어를 만든다.</p>
+  <div class="motif-grid">
+    <article class="motif-card">
+      <div class="box-motif"></div>
+      <h3>01. BOX</h3>
+      <p class="muted">새로운 기억을 열어보는 순간과 발견을 상징한다.</p>
+    </article>
+    <article class="motif-card">
+      <div class="tape">PERSONAL ARCHIVE</div>
+      <h3>02. LABEL & TAPE</h3>
+      <p class="muted">물건에 붙은 이름표와 포장 테이프로 개인적인 기록을 표현한다.</p>
+    </article>
+    <article class="motif-card">
+      <div class="barcode"></div>
+      <h3>03. BARCODE</h3>
+      <p class="muted">물건을 분류하고 각자의 이야기를 아카이빙하는 시스템을 상징한다.</p>
+    </article>
+    <article class="motif-card">
+      <div class="photo-motif"></div>
+      <h3>04. PHOTO & STAMP</h3>
+      <p class="muted">사진과 스탬프로 추억, 날짜, 기억의 흔적을 표현한다.</p>
+    </article>
+  </div>
+</section>
 
-      <article class="card">
-        <div class="number">03 / GENRE & FORMAT</div>
-        <h3>장르와 포맷</h3>
-        <p>라이프스타일 · 인터뷰 · 휴먼 스토리. 출연자가 소장품을 공개하며 이야기를 나누는 토크형 콘텐츠.</p>
-      </article>
+<section id="identity">
+  <span class="section-label">03 / VISUAL IDENTITY</span>
+  <h2>Design System</h2>
+  <div class="identity-grid">
+    <article class="panel">
+      <h3>Color Palette</h3>
+      <div class="swatches">
+        <div class="swatch"><div class="swatch-color" style="background:#f7efe5"></div>#F7EFE5</div>
+        <div class="swatch"><div class="swatch-color" style="background:#e6d7c5"></div>#E6D7C5</div>
+        <div class="swatch"><div class="swatch-color" style="background:#c9b49a"></div>#C9B49A</div>
+        <div class="swatch"><div class="swatch-color" style="background:#a84630"></div>#A84630</div>
+        <div class="swatch"><div class="swatch-color" style="background:#3b2b23"></div>#3B2B23</div>
+      </div>
+    </article>
+    <article class="panel">
+      <h3>Typography</h3>
+      <div class="type-sample"><strong>UNBOX MY LIFE</strong>메인 타이틀 / Bold</div>
+      <div class="type-sample"><strong>하나의 물건, 하나의 이야기</strong>서브 타이틀 / Medium</div>
+      <p class="muted">제목은 굵고 명확하게, 본문은 읽기 쉬운 산세리프체로 구성한다.</p>
+    </article>
+    <article class="panel">
+      <h3>Logo & Graphic Rules</h3>
+      <p><strong>UNBOX MY LIFE</strong></p>
+      <p class="muted">로고는 넉넉한 여백을 확보하고, 박스·라벨·바코드 모티프와 함께 사용한다.</p>
+    </article>
+    <article class="panel">
+      <h3>Design Direction</h3>
+      <p>따뜻한 아카이브 감성, 종이 질감, 절제된 레이아웃, 기록물에서 영감을 받은 그래픽.</p>
+      <p class="muted">핵심 요소를 반복하되 콘텐츠에 따라 사진과 모티프의 배치를 바꾼다.</p>
+    </article>
+  </div>
+</section>
 
-      <article class="card">
-        <div class="number">04 / KEY POINTS</div>
-        <h3>관점 포인트</h3>
-        <p><strong>OBJECT</strong> 물건의 의미<br>
-        <strong>MEMORY</strong> 연결된 추억과 감정<br>
-        <strong>STORY</strong> 한 사람의 개성과 삶</p>
-      </article>
-    </section>
+<section id="banners">
+  <span class="section-label">04 / APPLICATION</span>
+  <h2>Banner Design</h2>
+  <p>하나의 시각적 아이덴티티를 서로 다른 매체에 적용한 배너 시안.</p>
+  <div class="banner-grid">
+    <article>
+      <p><strong>01. Main Banner — 1920 × 600 px</strong></p>
+      <div class="banner banner-main">
+        <small>A PERSONAL ARCHIVE</small>
+        <h3>UNBOX MY LIFE</h3>
+        <p>물건을 열면, 한 사람의 이야기가 열린다.</p>
+        <span class="stamp">MEMORY INSIDE</span>
+      </div>
+    </article>
+    <article>
+      <p><strong>02. Web Banner — 1200 × 628 px</strong></p>
+      <div class="banner banner-web">
+        <small>OBJECT × MEMORY × STORY</small>
+        <h3>하나의 물건,<br>하나의 이야기</h3>
+        <p>당신에게 특별한 의미가 있는 물건은 무엇인가요?</p>
+        <span class="stamp">SHARE YOUR STORY</span>
+      </div>
+    </article>
+    <article>
+      <p><strong>03. Horizontal Banner — 970 × 250 px</strong></p>
+      <div class="banner banner-wide">
+        <div><small>PERSONAL ARCHIVE</small><h3>UNBOX MY LIFE</h3><p>당신의 기억을 열어보세요.</p></div>
+        <span class="stamp">EP.01</span>
+      </div>
+    </article>
+    <article>
+      <p><strong>04. Card News — 1080 × 1080 px</strong></p>
+      <div class="banner banner-square">
+        <small>OBJECT × MEMORY × STORY</small>
+        <h3>당신의 상자에는<br>무엇이 있나요?</h3>
+        <p>물건에 담긴 기억을 들려주세요.</p>
+        <span class="stamp">UNBOX MY LIFE</span>
+      </div>
+    </article>
+  </div>
+</section>
+</main>
 
-    <section class="object">
-      <div class="eyebrow">OBJECT × MEMORY × STORY</div>
-      <h2>모든 물건에는 이야기가 있다.</h2>
-      <p>당신에게 가장 특별한 물건은 무엇인가요?</p>
-      <strong>OPEN YOUR STORY.</strong>
-    </section>
-  </main>
-
-  <footer>
-    UNBOX MY LIFE · 하나의 물건, 하나의 이야기
-  </footer>
+<footer>
+  <strong>UNBOX MY LIFE</strong>
+  <span>하나의 물건, 하나의 이야기</span>
+  <span>OBJECT × MEMORY × STORY</span>
+</footer>
 </body>
 </html>
-
