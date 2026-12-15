@@ -3,52 +3,52 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>UNBOX MY LIFE | Newsletter</title>
   <style>
     * { box-sizing: border-box; }
 
     body {
       margin: 0;
+      padding: 24px 0;
       background: #F7EFE5;
       color: #3B2B23;
-      font-family: Arial, "Apple SD Gothic Neo", sans-serif;
-      line-height: 1.65;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
     }
 
     .newsletter {
       width: 100%;
       max-width: 600px;
-      margin: 0 auto;
+      margin: auto;
       background: #FFF9F2;
       overflow: hidden;
     }
 
-    .header {
-      padding: 34px 32px 24px;
+    header {
+      padding: 28px 24px;
       text-align: center;
       border-bottom: 1px solid #C9B49A;
     }
 
     .logo {
-      font-size: 30px;
+      font-size: 29px;
       font-weight: 800;
       letter-spacing: 1px;
-      line-height: 1.15;
     }
 
     .tagline {
-      margin-top: 12px;
       font-size: 11px;
       letter-spacing: 3px;
+      margin-top: 8px;
     }
 
-    .main-visual {
-      padding: 42px 32px;
+    .hero {
+      padding: 30px 24px;
       background: #E6D7C5;
     }
 
-    .eyebrow {
+    .label {
       color: #A84630;
       font-size: 11px;
       font-weight: bold;
@@ -56,154 +56,91 @@
     }
 
     h1 {
-      margin: 14px 0;
-      font-size: 34px;
-      line-height: 1.35;
+      font-size: 32px;
+      line-height: 1.4;
+      margin: 12px 0;
     }
 
-    .intro {
-      font-size: 15px;
-      max-width: 470px;
+    .banner {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin-top: 22px;
     }
 
-    .object-card {
-      margin-top: 26px;
-      padding: 22px;
-      border: 1px solid #C9B49A;
-      background: #F7EFE5;
-    }
-
-    .object-label {
-      display: inline-block;
-      padding: 4px 10px;
-      background: #A84630;
-      color: #FFF9F2;
-      font-size: 11px;
-      letter-spacing: 1px;
-    }
-
-    .object-title {
-      margin: 14px 0 6px;
-      font-size: 20px;
-      font-weight: bold;
-    }
-
-    .section {
-      padding: 30px 32px;
+    section {
+      padding: 28px 24px;
       border-bottom: 1px solid #E6D7C5;
     }
 
     h2 {
-      margin: 0 0 12px;
+      margin: 6px 0 12px;
       font-size: 22px;
     }
 
     h3 {
-      margin: 0 0 8px;
+      margin: 8px 0;
       font-size: 18px;
     }
 
-    p {
-      margin: 8px 0;
-      font-size: 15px;
-    }
-
-    .section-label {
-      margin-bottom: 8px;
-      color: #A84630;
-      font-size: 11px;
-      font-weight: bold;
-      letter-spacing: 2px;
-    }
+    p { font-size: 15px; }
 
     .story {
-      padding: 20px;
+      padding: 18px;
       background: #F7EFE5;
       border-left: 4px solid #A84630;
     }
 
-    .story-meta {
-      color: #8B6D59;
-      font-size: 11px;
-      letter-spacing: 1px;
-    }
-
     .cta {
-      padding: 36px 28px;
       text-align: center;
       background: #E6D7C5;
     }
 
-    .cta-label {
+    .stamp {
       display: inline-block;
-      padding: 12px 20px;
       border: 2px solid #A84630;
+      padding: 10px 18px;
       color: #A84630;
-      font-weight: 800;
-      letter-spacing: 2px;
-    }
-
-    .footer {
-      padding: 24px 32px;
-      text-align: center;
-      color: #FFF9F2;
-      background: #3B2B23;
-    }
-
-    .footer-title {
-      font-size: 16px;
       font-weight: bold;
       letter-spacing: 2px;
     }
 
-    .footer p {
-      font-size: 11px;
+    footer {
+      padding: 24px;
+      background: #3B2B23;
+      color: #FFF9F2;
+      text-align: center;
     }
 
-    .barcode {
-      display: flex;
-      justify-content: center;
-      gap: 3px;
-      margin-top: 18px;
-    }
-
-    .barcode span {
-      display: block;
-      height: 24px;
-      background: #FFF9F2;
-    }
+    footer p { font-size: 12px; }
 
     @media (max-width: 400px) {
-      .header, .section { padding-left: 24px; padding-right: 24px; }
-      .main-visual { padding: 30px 24px; }
-      h1 { font-size: 29px; }
+      h1 { font-size: 27px; }
+      .logo { font-size: 25px; }
     }
   </style>
 </head>
 <body>
   <main class="newsletter">
-    <header class="header">
+    <header>
       <div class="logo">UNBOX MY LIFE</div>
       <div class="tagline">OBJECT × MEMORY × STORY</div>
     </header>
 
-    <section class="main-visual">
-      <div class="eyebrow">A STORY BEHIND AN OBJECT</div>
+    <div class="hero">
+      <div class="label">A STORY BEHIND AN OBJECT</div>
       <h1>하나의 물건,<br>하나의 이야기</h1>
-      <p class="intro">
+      <p>
         물건을 열면, 한 사람의 이야기가 시작됩니다.
-        UNBOX MY LIFE는 일상 속 물건에 담긴 기억과 감정을
-        함께 나누는 프로그램입니다.
+        일상 속 물건에 담긴 기억과 감정을 함께 나누는 프로그램입니다.
       </p>
-      <div class="object-card">
-        <span class="object-label">OBJECT No. 01</span>
-        <div class="object-title">나의 기억 상자</div>
-        <p>오래 간직해 온 물건 하나에는 나만의 특별한 순간이 담겨 있습니다.</p>
-      </div>
-    </section>
+      <img class="banner"
+           src="./newsletter-banner.png"
+           alt="UNBOX MY LIFE 뉴스레터 대표 이미지">
+    </div>
 
-    <section class="section">
-      <div class="section-label">ABOUT THE PROGRAM</div>
+    <section>
+      <div class="label">ABOUT THE PROGRAM</div>
       <h2>프로그램 소개</h2>
       <p>
         UNBOX MY LIFE는 소중한 물건을 통해 개인의 기억과 이야기를
@@ -212,38 +149,29 @@
       </p>
     </section>
 
-    <section class="section">
-      <div class="section-label">MEMORY ARCHIVE / OBJECT 01</div>
+    <section>
+      <div class="label">MEMORY ARCHIVE / OBJECT 01</div>
       <h2>이번 호의 이야기</h2>
       <div class="story">
-        <div class="story-meta">A SMALL OBJECT, A BIG MEMORY</div>
         <h3>오래된 물건 속에 남은 순간</h3>
         <p>
-          오래된 사진, 작은 선물, 낡은 공책처럼 일상 속 물건에는
-          시간이 지나도 잊히지 않는 사람과 순간이 담겨 있습니다.
+          오래된 사진, 작은 선물, 낡은 공책에는 시간이 지나도
+          잊히지 않는 사람과 순간이 담겨 있습니다.
         </p>
       </div>
     </section>
 
     <section class="cta">
-      <div class="section-label">YOUR STORY MATTERS</div>
-      <div class="cta-label">SHARE YOUR STORY</div>
-      <p>당신에게 특별한 의미가 있는 물건은 무엇인가요?</p>
+      <div class="label">YOUR STORY MATTERS</div>
+      <p><span class="stamp">SHARE YOUR STORY</span></p>
+      <h3>당신에게 특별한 의미가 있는 물건은 무엇인가요?</h3>
       <p>그 물건에 담긴 이야기를 함께 나눠 주세요.</p>
     </section>
 
-    <footer class="footer">
-      <div class="footer-title">UNBOX MY LIFE</div>
+    <footer>
+      <strong>UNBOX MY LIFE</strong>
       <p>하나의 물건, 하나의 이야기</p>
       <p>OBJECT × MEMORY × STORY</p>
-      <div class="barcode">
-        <span style="width:2px"></span><span style="width:5px"></span>
-        <span style="width:2px"></span><span style="width:3px"></span>
-        <span style="width:6px"></span><span style="width:2px"></span>
-        <span style="width:4px"></span><span style="width:2px"></span>
-        <span style="width:5px"></span><span style="width:2px"></span>
-        <span style="width:3px"></span><span style="width:6px"></span>
-      </div>
     </footer>
   </main>
 </body>
